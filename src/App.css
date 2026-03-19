@@ -1,0 +1,77 @@
+.body{
+    margin: 0%;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    background: white;
+}
+.hero{
+    
+    height: 100%;
+    width: 100%;
+    
+    text-align: center;
+    background-image: url(../public/success.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    text-align: center;
+    font-size: 50px;
+    line-height: normal;
+    
+}
+.About{
+    display: flex;
+    padding: 10px;
+    
+}
+.about-img{
+    width: 300px;
+    border-radius: 10px;
+    height: 300px;
+}
+.services{
+    text-align: center;
+    padding: 50px;
+    background-color: rgb(138, 194, 244);
+    
+
+}
+.services-cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+}
+.cards{
+    border: 3px solid black;
+    padding: 20px;
+    width: 150px;
+}
+.btn{
+    padding: 10px;
+    margin-top: 30px;
+}
+.contact{
+    display: flex;
+    padding: 50px;
+    background: teal;
+    color: black;
+    
+}
+.contact-form ,input, textarea{
+    display: block;
+    margin-bottom: 20px;
+    width: 80%;
+    padding: 5px;
+    
+
+}
